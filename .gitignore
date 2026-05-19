@@ -1,0 +1,35 @@
+# === CSV / Log output ===
+*.csv
+*.log
+
+# PowerShell transcript files
+*_transcript_*.txt
+
+# === Credential and secret files ===
+*.cred
+*.credential
+*.key
+*.pfx
+secrets.ps1
+credentials.ps1
+
+# === PowerShell module artifacts ===
+/Modules/
+*.psd1.bak
+
+# === Editor files ===
+.vscode/
+*.suo
+*.user
+
+# === Windows ===
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+ehthumbs.db
+
+# === macOS ===
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
